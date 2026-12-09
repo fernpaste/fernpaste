@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+<img width="300" src="https://file.garden/avCCqoJaWhS3dNFH/IRJ157ZQrj9mPHO0f3ngL94BSHwbg8HK5Ifw6nrWcDekDDzeQrQH2GyxSD7A.gif" alt="namehere">
+<div align="center">
 
-<!--
-**fernpaste/fernpaste** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="50" src="https://komarev.com/ghpvc/?username=fernpaste&label=݁𖠰&color=22B14C">
+  
+[strawpage](https://fern-paste.straw.page/) . [atabook](https://fernpaste.atabook.org/) 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary>blinkies</summary>
+<p align="center">
+<img width="150" src="https://64.media.tumblr.com/5635e04e821cbacf4e5a60c2502c2f36/580bb580408eaf99-b2/s100x200/44e56d41b39f4fa49e5cd781d6752b3450efe9e7.gifv" alt="namehere"> <img width="150" src="https://64.media.tumblr.com/fd5804b1915ddb573718da4a198f9b48/580bb580408eaf99-8e/s100x200/da77e95ad8bc4611b3e9b54091d6b2c24cee7c7d.gifv" alt="namehere"> <img width="150" src="https://64.media.tumblr.com/69a65b407bde7681d1e964d9974bdd87/580bb580408eaf99-1c/s100x200/36a3a801a956bc44a29bc6ce944d6c9cd7c7f23d.pnj" alt="namehere"> <img width="150" src="https://64.media.tumblr.com/533e64d53f103d6f59b78724c15ecb6e/580bb580408eaf99-44/s100x200/de77384fbe212c02a95f8f3429ddc87cbe01ae79.gifv" alt="namehere"> <img width="150" src="https://64.media.tumblr.com/40575861922d719dbe417dd8d5c7a7b7/580bb580408eaf99-12/s100x200/2326262a440492368d3b0c1f590565e272155af4.pnj" alt="namehere"> <img width="150" src="https://64.media.tumblr.com/5140b0422093c8d55b911a1513935e25/580bb580408eaf99-e9/s100x200/68eaa58ce80ffac4e9d372d6762426303871acbe.gifv" alt="namehere">
+<img width="400" src="https://64.media.tumblr.com/92cdbecb7415684b240e8560857087ad/580bb580408eaf99-bc/s400x600/aaf7a804f63d50c83125bc4b458c2f6f79c03536.gifv" alt="namehere"> <img width="400" src="https://64.media.tumblr.com/7ec8eeb23e57d9002411f5d9addc1a52/580bb580408eaf99-e5/s400x600/57f31dd1357dda8bfeb04b49551ff4a7b249fe06.pnj" alt="namehere">
+<img width="250" src="https://64.media.tumblr.com/30efde0f9d8ce44a467209e3b16a7e31/580bb580408eaf99-77/s250x400/0025669eec252eb2ef6105474040d10ef4196683.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/7a38da5cbd485dc0d3f7c58df18a59bc/580bb580408eaf99-27/s250x400/1cbc65e0200c324ee1c2e77eaefaf024dac182aa.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/90ff59eff9bac47ffbd1c7946128b0d6/580bb580408eaf99-29/s250x400/9cf9ccb23994b26b67fe90143c58b9c55bae916e.gifv" alt="namehere">
+<img width="250" src="https://64.media.tumblr.com/179ff41b79bc0d00ef40ec2c3c809be2/580bb580408eaf99-76/s250x400/56516296006a137c564e77c1075c3b3a0e753705.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/3f3682a4aaf03df6ee82d1c297165f38/580bb580408eaf99-94/s250x400/1289ee88f24b64af523802f5e6cc7362298bad36.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/3597c2494602ff9f886f3806c0ebdd85/580bb580408eaf99-4f/s250x400/759108d9106a606cc39d2c9b7d91caeccf1406ee.gifv" alt="namehere">
+<img width="250" src="https://64.media.tumblr.com/fc709edeaeed4e4781244d30c2393273/580bb580408eaf99-86/s250x400/2bb4c52a9bab6c49f1aa7ca5da69620fafe0e9ef.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/c4443226b73dcea5c7aa47016f460d32/580bb580408eaf99-c6/s250x400/47060fc9b1e30149780acf7f8b0818946ca72175.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/eb81afe98c34f4636c6a466d328033fd/580bb580408eaf99-05/s250x400/ab26ac2bb87d29635b1fb03abc342dabdf7a03d8.gifv" alt="namehere">
+<img width="250" src="https://64.media.tumblr.com/3377fd7d18367e016e61c12a085e12ee/580bb580408eaf99-69/s250x400/7133a1b75a65e00bb0841831659b0a00184ab3a6.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/4d38b26df914cdfb72d45d3b2f07c8f7/580bb580408eaf99-a5/s250x400/5f92d7d5a5dbd56f7a7ae12a6ffef71b4f4a7adb.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/ce4528455ea48159d68757539dce5fda/580bb580408eaf99-f5/s250x400/b6e35aabbceaec8246fd71b2131586994c843239.gifv" alt="namehere">
+<img width="250" src="https://64.media.tumblr.com/4ecbacb38ae5068c7f6c1b42835a1244/580bb580408eaf99-a7/s250x400/bb866badc1cdf00ac804ee021f31a01eb85e89ce.gifv" alt="namehere"> <img width="250" src="https://64.media.tumblr.com/c020d205118ce3fbf2e49a1815ced2e2/580bb580408eaf99-f4/s250x400/d75a7903e386700a7004ba19efa0960a3cd86260.gifv" alt="namehere">
+</details>
