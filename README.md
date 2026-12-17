@@ -4,7 +4,7 @@
 
 <img width="50" src="https://komarev.com/ghpvc/?username=fernpaste&label=݁𖠰&color=22B14C">
   
-[strawpage](https://fern-paste.straw.page/) . [atabook](https://fernpaste.atabook.org/) 
+[COLOR MY TREE!!](https://colormytree.me/2026/01M90D9T7EEKHB2XA951CJKKF6) . [strawpage](https://fern-paste.straw.page/) . [atabook](https://fernpaste.atabook.org/) 
 
 <details>
 <summary>blinkies</summary>
